@@ -28,9 +28,8 @@ export default function DiferencialCard({
 }: DiferencialCardProps) {
   const [zoomImage, setZoomImage] = useState<string | null>(null);
 
-
   function setSelectedImage(img: string): void {
-    throw new Error('Function not implemented.');
+    setZoomImage(img);
   }
 
   return (
